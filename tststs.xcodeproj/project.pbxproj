@@ -10,9 +10,22 @@
 		698DF38F30E3A798003F44B9 /* tststs.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = tststs.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		698DF3B130E3A798003F44B9 /* Exceptions for "tststs" folder in "tststs" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 698DF38E30E3A798003F44B9 /* tststs */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		698DF39130E3A798003F44B9 /* tststs */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				698DF3B130E3A798003F44B9 /* Exceptions for "tststs" folder in "tststs" target */,
+			);
 			path = tststs;
 			sourceTree = "<group>";
 		};
@@ -255,6 +268,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 7MKKNG77AJ;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = tststs/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -287,6 +301,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 7MKKNG77AJ;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = tststs/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
